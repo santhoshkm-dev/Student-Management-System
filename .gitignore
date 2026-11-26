@@ -1,0 +1,14 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Database files
+*.db
+
+# Database configuration and credentials
+db_config.json
+.env
+
+# Virtual environments
+venv/
+.venv/
